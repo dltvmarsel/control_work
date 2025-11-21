@@ -1,0 +1,8 @@
+{% extends "tasks/base.html" %}
+
+{% block content %}
+<h1>{{ task.title }}</h1>
+<p><strong>Категория:</strong> {{ task.category.name }}</p>
+<p>{{ task.description }}</p>
+<a class="btn btn-secondary" href="/tasks/">Назад к списку задач</a>
+{% endblock %}

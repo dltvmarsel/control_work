@@ -1,0 +1,13 @@
+{% extends "tasks/base.html" %}
+
+{% block content %}
+<h1>Создать задачу</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="btn btn-success">Создать</button>
+</form>
+
+<a class="btn btn-secondary mt-2" href="/tasks/">Отмена</a>
+{% endblock %}
